@@ -742,7 +742,7 @@ O Brand Portal 6.4.2 em diante usa a interface OAuth (`https://legacy-oauth.clou
 
 ## Pesquisar aprimoramentos
 
-Os administradores podem fazer com que os predicados de propriedade não diferenciem letras maiúsculas de minúsculas usando o Predicado de propriedade atualizado, que tem uma marca de seleção para não diferenciar maiúsculas e minúsculas. Essa opção está disponível para o Predicado de propriedades e o Predicado de propriedades de vários valores.\
+Os administradores podem fazer com que os predicados de propriedade não diferenciem maiúsculas de minúsculas usando o Predicado de propriedade atualizado, que tem uma marca de seleção para não diferenciar maiúsculas e minúsculas. Essa opção está disponível para o Predicado de propriedades e o Predicado de propriedades de vários valores.\
 No entanto, a pesquisa que não diferencia maiúsculas de minúsculas é comparativamente mais lenta do que a pesquisa padrão para o Predicado de propriedade. Se houver muitos predicados que não diferenciam maiúsculas de minúsculas no filtro de pesquisa, a pesquisa poderá ficar lenta. A Adobe recomenda usar a pesquisa que não diferencia maiúsculas de minúsculas criteriosamente.
 
 ## O que mudou na versão 6.4.1 {#what-changed-in-2}
