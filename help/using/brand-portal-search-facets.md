@@ -27,11 +27,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: e48edcb1ed5d76686794f7a7ed6389c7f4ab1ed3
 workflow-type: tm+mt
-source-wordcount: 1363
+source-wordcount: '1363'
 ht-degree: 9%
-
 ---
-
 # Usar aspetos personalizados de pesquisa {#use-custom-search-facets}
 
 Os administradores podem adicionar predicados de pesquisa ao painel [!UICONTROL Filtros] para personalizar a pesquisa e tornar a funcionalidade de pesquisa versátil.
@@ -62,7 +60,7 @@ Você pode usar vários predicados de pesquisa para personalizar o painel **[!UI
 
    ![](assets/edit-search-form-1.png)
 
-1. Na página [!UICONTROL Editar formulário de pesquisa], arraste um predicado da guia [!UICONTROL Selecionar predicado] para o painel principal. Por exemplo, arraste o **[!UICONTROL Predicado de propriedade]**.
+1. Na página [!UICONTROL Editar formulário de pesquisa], arraste um predicado da guia [!UICONTROL Predicado do Select] para o painel principal. Por exemplo, arraste o **[!UICONTROL Predicado de propriedade]**.
 
    O campo **[!UICONTROL Propriedade]** aparece no painel principal e a guia **[!UICONTROL Configurações]** à direita exibe os predicados da propriedade.
 
@@ -74,8 +72,8 @@ Você pode usar vários predicados de pesquisa para personalizar o painel **[!UI
 
 1. Na guia **[!UICONTROL Configurações]**, digite um rótulo, um texto para o espaço reservado e uma descrição para o predicado da propriedade.
 
-   * Selecione **[!UICONTROL Pesquisa parcial]** se desejar permitir a pesquisa parcial de frases (e a pesquisa com curinga) de ativos com base no valor da propriedade especificada. Por padrão, o predicado é compatível com a pesquisa de texto completo.
-   * Selecione **[!UICONTROL Ignorar maiúsculas e minúsculas]** se desejar que a pesquisa de ativos baseada no valor da propriedade não diferencie maiúsculas de minúsculas. Por padrão, a pesquisa por valores de propriedade no Filtro de pesquisa diferencia maiúsculas de minúsculas.
+   * Select **[!UICONTROL Pesquisa parcial]**, se desejar permitir a pesquisa parcial de frases (e a pesquisa curinga) de ativos com base no valor da propriedade especificada. Por padrão, o predicado é compatível com a pesquisa de texto completo.
+   * Select **[!UICONTROL Ignore maiúsculas e minúsculas]**, se desejar que a pesquisa de ativos baseada no valor da propriedade não diferencie maiúsculas de minúsculas. Por padrão, a pesquisa por valores de propriedade no Filtro de pesquisa diferencia maiúsculas de minúsculas.
 
    >[!NOTE]
    >

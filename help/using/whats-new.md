@@ -138,7 +138,7 @@ A migração não afeta seu conjunto de dados, ativos, usuários ou quaisquer co
 
 ### Artigos de referência {#reference-articles}
 
-* [Introdução aos perfis do Adobe](https://helpx.adobe.com/br/enterprise/kb/introducing-adobe-profiles.html)
+* [Introdução aos perfis do Adobe](https://helpx.adobe.com/enterprise/kb/introducing-adobe-profiles.html)
 
 * [Gerenciar perfis do Adobe](https://helpx.adobe.com/br/enterprise/using/manage-adobe-profiles.html)
 
@@ -228,7 +228,7 @@ To activate Brand Portal on your AEM Assets as a Cloud Service instance:
 
 ![View Status](assets/create-environment5.png)
 
-See [activate Brand Portal on AEM Assets as a Cloud Service](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/assets/brand-portal/configure-aem-assets-with-brand-portal).
+See [activate Brand Portal on AEM Assets as a Cloud Service](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/brand-portal/configure-aem-assets-with-brand-portal).
 
 ### Asset Sourcing on AEM Assets as a Cloud Service {#asset-sourcing-on-cloud-service}
 
@@ -236,7 +236,7 @@ The Asset Sourcing feature is now available on AEM Assets as a Cloud Service. Th
 
 Earlier, Asset Sourcing was only available on AEM Assets (on premise and managed service). 
 
-See [Asset Sourcing in Brand Portal](https://experienceleague.adobe.com/pt-br/docs/experience-manager-brand-portal/using/asset-sourcing-in-brand-portal/brand-portal-asset-sourcing).
+See [Asset Sourcing in Brand Portal](https://experienceleague.adobe.com/en/docs/experience-manager-brand-portal/using/asset-sourcing-in-brand-portal/brand-portal-asset-sourcing).
 -->
 
 ### Download de ativo {#asset-download-setting}
@@ -742,7 +742,7 @@ O Brand Portal 6.4.2 em diante usa a interface OAuth (`https://legacy-oauth.clou
 
 ## Pesquisar aprimoramentos
 
-Os administradores podem fazer com que os predicados de propriedade não diferenciem letras maiúsculas de minúsculas usando o Predicado de propriedade atualizado, que tem uma marca de seleção para não diferenciar maiúsculas e minúsculas. Essa opção está disponível para o Predicado de propriedades e o Predicado de propriedades de vários valores.\
+Os administradores podem fazer com que os predicados de propriedade não diferenciem maiúsculas de minúsculas usando o Predicado de propriedade atualizado, que tem uma marca de seleção para não diferenciar maiúsculas e minúsculas. Essa opção está disponível para o Predicado de propriedades e o Predicado de propriedades de vários valores.\
 No entanto, a pesquisa que não diferencia maiúsculas de minúsculas é comparativamente mais lenta do que a pesquisa padrão para o Predicado de propriedade. Se houver muitos predicados que não diferenciam maiúsculas de minúsculas no filtro de pesquisa, a pesquisa poderá ficar lenta. A Adobe recomenda usar a pesquisa que não diferencia maiúsculas de minúsculas criteriosamente.
 
 ## O que mudou na versão 6.4.1 {#what-changed-in-2}

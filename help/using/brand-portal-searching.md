@@ -60,7 +60,7 @@ Para pesquisar ativos no Brand Portal:
    >* Pelo menos 3 caracteres são necessários no Omnisearch para que as sugestões de pesquisa sejam exibidas.
    >* Quando você pesquisa por `mountain biking`, o Omnisearch retorna todos os ativos nos resultados da pesquisa que têm `mountain` e `biking` disponíveis nos campos de metadados. Por exemplo, `mountain` no campo `Title` e `biking` no campo `Description`. Ambos os termos devem estar disponíveis nos campos de metadados para serem exibidos nos resultados da pesquisa. No entanto, o Omnisearch retorna o ativo nos resultados da pesquisa mesmo se apenas um dos dois termos estiver disponível no campo de metadados Tags inteligentes. Por exemplo, suponha que um ativo tenha `mountain` como uma Marca Inteligente, mas não tenha `biking` em nenhum outro campo de metadados. Em seguida, procure por `mountain biking`. O Omnisearch ainda retorna o ativo nos resultados da pesquisa. Esse fluxo de trabalho garante que os ativos com tags relevantes não sejam perdidos.
 
-1. Selecione entre as sugestões relacionadas que aparecem na lista suspensa para acessar ativos relevantes rapidamente.
+1. Select das sugestões relacionadas que aparecem na lista suspensa para acessar ativos relevantes rapidamente.
 
    ![](assets/assets-search-result.png)
 
